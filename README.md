@@ -1,8 +1,8 @@
 <p align="center">
   <img src="fatma-yasser-github-banner-v5.png" width="100%" alt="Fatma Yasser GitHub Banner" />
 </p>
-<h3 align="center" style="color:#E31B23;">
-  Computer Science Student 🐞
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E31B23&center=true&vCenter=true&width=400&lines=Computer+Science+Student+🐞" />
 </h3>
 
 <p align="center">
