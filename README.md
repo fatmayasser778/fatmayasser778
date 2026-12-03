@@ -1,12 +1,6 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=E31B23&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Fatma+Yasser;Turning+Bugs+into+Features;Just+One+Lucky+Charm+Away!" alt="Typing SVG" />
-  <br/>
-  <img src="https://media.tenor.com/0AVbKGY_MwAAAAAi/ladybug-miraculous.gif" width="100" alt="Ladybug animation" />
-</h1>
-
-<h3 align="center">
-  🐞 A Little Magic, A Lot of Code 🖤
-</h3>
+<p align="center">
+  <img src="fatma-yasser-github-banner-v5.png" width="100%" alt="Fatma Yasser GitHub Banner" />
+</p>
 <h3 align="center">Computer Science Student | Aspiring Full-Stack Developer</h3>
 
 <p align="center">
