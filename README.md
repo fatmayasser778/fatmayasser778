@@ -2,9 +2,8 @@
   <img src="fatma-yasser-github-banner-v5.png" width="100%" alt="Fatma Yasser GitHub Banner" />
 </p>
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E31B23&center=true&vCenter=true&width=400&lines=Computer+Science+Student+🐞" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=E31B23&height=50&section=header&text=Computer%20Science%20Student&fontSize=22&fontColor=E31B23" />
 </h3>
-
 <p align="center">
   <a href="mailto:Fatmayasser797@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Fatmayasser797%40gmail.com-c0392b?style=flat&logo=gmail&logoColor=white" alt="Gmail" />
