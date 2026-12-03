@@ -1,7 +1,7 @@
 <p align="center">
   <img src="fatma-yasser-github-banner-v5.png" width="100%" alt="Fatma Yasser GitHub Banner" />
 </p>
-<h3 align="center">Computer Science Student | Aspiring Full-Stack Developer</h3>
+<h3 align="center" style="color:E31B23;">Computer Science Student</h3>
 
 <p align="center">
   <a href="mailto:Fatmayasser797@gmail.com">
