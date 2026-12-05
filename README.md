@@ -16,7 +16,7 @@
 - 🎓 I'm a Computer Science student at Damanhour University.
 - 🌱 Currently learning and building my skills in **Full-Stack Web Development**.
 - 💻 I enjoy exploring new technologies, solving problems, and turning ideas into projects.
-- 📄 My CV: **[Add your CV link here](YOUR_CV_LINK)**
+- 📄 My CV: **[ CV link here](YOUR_CV_LINK)**
 
 <h3 align="left">Connect with me:</h3>
 
